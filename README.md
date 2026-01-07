@@ -1,4 +1,4 @@
-# T-Mobile AI Agent (Billing Support)
+# Billing Support AI Agent
 
 A sophisticated multi-agent customer support system powered by **Google Gemini**, **Perplexity AI**, and **ElevenLabs**. This agent specializes in handling complex billing inquiries, including explanation of charges, dispute resolution, and payment processing.
 
@@ -30,8 +30,8 @@ A sophisticated multi-agent customer support system powered by **Google Gemini**
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/tmobile-billing-agent.git
-cd tmobile-billing-agent
+git clone https://github.com/yourusername/billing-agent.git
+cd billing-agent
 ```
 
 ### 2. Install Dependencies
